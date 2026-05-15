@@ -1,0 +1,10 @@
+[Unit]
+Description=GeniePod hardware health check
+After=genie-first-boot.service genie-esp-hosted.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/genie/factory/health-check.sh
+
+[Install]
+WantedBy=multi-user.target

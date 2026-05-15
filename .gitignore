@@ -1,0 +1,13 @@
+# Local NVIDIA BSP/build artifacts
+/Linux_for_Tegra/
+/build/
+/downloads/
+/artifacts/
+/mfi_*/
+*.img
+*.raw
+*.tbz2
+*.tar.gz
+
+# Logs
+*.log

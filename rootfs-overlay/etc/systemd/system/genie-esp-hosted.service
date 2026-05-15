@@ -1,0 +1,13 @@
+[Unit]
+Description=GeniePod ESP-Hosted WiFi/BLE bring-up
+After=local-fs.target systemd-modules-load.service
+Before=network-pre.target NetworkManager.service
+DefaultDependencies=yes
+
+[Service]
+Type=oneshot
+ExecStart=/opt/genie/factory/esp-hosted-init.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

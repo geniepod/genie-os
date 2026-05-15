@@ -1,0 +1,24 @@
+golden_image_version: "0.1.0"
+product: "geniepod-home-v1"
+jetpack: "6.2.1+b38"
+l4t: "R36.4.7"
+cuda: "12.6"
+board_target: "jetson-orin-nano-devkit"
+boot_media: "nvme0n1p1"
+
+hardware:
+  compute: "Jetson Orin Nano 8GB"
+  storage: "M.2 NVMe 2280, PCIe Gen3 x4"
+  wifi_ble: "ESP32-C5 over ESP-Hosted-NG SPI"
+  thread: "ESP32-H2 OpenThread RCP over UART"
+  audio_input: "ES7210 plus 4x IM73A135 top microphone daughterboard"
+  audio_output: "2x TAS5825M over TDM/I2C"
+  led: "SKC6812 RGBW lower light seam"
+  security: "TPM2 for sealed storage"
+
+payloads:
+  genie_core: "unset"
+  models: "unset"
+  esp32_c5_firmware: "unset"
+  esp32_h2_firmware: "unset"
+  esp_hosted_module: "unset"

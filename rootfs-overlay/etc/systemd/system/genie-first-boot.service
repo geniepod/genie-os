@@ -1,0 +1,13 @@
+[Unit]
+Description=GeniePod first boot provisioning
+After=local-fs.target systemd-udev-settle.service
+Wants=systemd-udev-settle.service
+ConditionPathExists=!/data/config/.genie_first_boot_done
+
+[Service]
+Type=oneshot
+ExecStart=/opt/genie/factory/first-boot.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
